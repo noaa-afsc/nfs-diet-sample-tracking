@@ -33,7 +33,9 @@ Links to Google Docs and Sheets
 
 ### Metadata 
 
-[Sample Metadata](https://docs.google.com/spreadsheets/d/19Gn82oq5ne_PSJ0aO8UxtFOog2WN1CsQmlZtumLa4TA/edit?gid=0#gid=0) 
+[Sample NFS Metadata](https://docs.google.com/spreadsheets/d/19Gn82oq5ne_PSJ0aO8UxtFOog2WN1CsQmlZtumLa4TA/edit?gid=0#gid=0) 
+
+[Sample SSL Metadata](https://docs.google.com/spreadsheets/d/1WcugKYG0iVII3nmrQFkMp7smwt80RAO6bmLpLcfwA_Y/edit?gid=0#gid=0) 
 
 ### Conference Abstracts and Presentations
 
